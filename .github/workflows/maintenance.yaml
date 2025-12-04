@@ -2,10 +2,10 @@ name: Automated Maintenance
 on:
   schedule:
     - cron: '0 13 * * *'
-  workflow_dispatch: # Enables on-demand/manual triggering
+  workflow_dispatch: null # Enables on-demand/manual triggering
 jobs:
   job:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
